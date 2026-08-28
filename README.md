@@ -131,18 +131,34 @@ Data → Insights → Machine Learning → Automation → Production → Busines
 <img src="https://skillicons.dev/icons?i=docker,git,linux,flask" />
 </p>
 
+
 ### 📊 BI & Visualization
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=powerbi" />
+  <a href="https://powerbi.microsoft.com/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-icon.svg" alt="Power BI" width="50" height="50"/>
+  </a>
+
+  <a href="https://www.qlik.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/qlik" alt="Qlik Sense" width="50" height="50"/>
+  </a>
+
+  <a href="https://pandas.pydata.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/pandas" alt="Pandas" width="50" height="50"/>
+  </a>
+
+  <a href="https://seaborn.pydata.org/" target="_blank">
+    <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg"
+       alt="Seaborn"
+       width="45"
+       height="45"/>
+  </a>
+
+  <a href="https://grafana.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/grafana" alt="Grafana" width="50" height="50"/>
+  </a>
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Qlik_Sense-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-</p>
 
 ---
 
