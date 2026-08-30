@@ -164,19 +164,6 @@ Data → Insights → Machine Learning → Automation → Production → Busines
 
 ## 🔬 What I Like Building
 
-```python
-class DataEngineer:
-    def build_solution(self, problem):
-        data = self.collect(problem)
-        data = self.clean(data)
-        insights = self.analyze(data)
-
-        model = self.train(insights)
-        pipeline = self.industrialize(model)
-
-        return self.deploy(pipeline)
-```
-
 🔹 End-to-end Machine Learning pipelines
 🔹 Predictive models for business problems
 🔹 Automated data processing workflows
